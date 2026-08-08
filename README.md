@@ -17,7 +17,7 @@ Below is the complete index of presentation files alongside detailed summaries o
 
 ### 1. `presentations/2026-01-01-mcunet-tiny-deep-learning.pptx` (Slide Deck)
 * **Focus Area:** System–Algorithm Co-Design for MCUs
-* **Document Summary:** Examines MCUNet (Lin et al., NeurIPS 2020), which enables ImageNet-scale deep learning on resource-constrained microcontrollers[cite: 9]. It addresses MCU limitations (SRAM <100 KB, Flash <1 MB) by focusing on activation memory reduction rather than FLOP count alone[cite: 9]. Key elements include **TinyNAS** (a two-stage memory-aware search optimizing width multipliers and resolutions before searching) and **TinyEngine** (an inference runtime that eliminates dynamic interpreter overhead, generating direct C code with operator fusion, loop unrolling, and loop tiling)[cite: 9].
+* **Document Summary:** Examines MCUNet (Lin et al., NeurIPS 2020), which enables ImageNet-scale deep learning on resource-constrained microcontrollers. It addresses MCU limitations (SRAM <100 KB, Flash <1 MB) by focusing on activation memory reduction rather than FLOP count alone. Key elements include **TinyNAS** (a two-stage memory-aware search optimizing width multipliers and resolutions before searching) and **TinyEngine** (an inference runtime that eliminates dynamic interpreter overhead, generating direct C code with operator fusion, loop unrolling, and loop tiling).
 * **Detailed Notes:** [`docs/literature-reviews/mcunet-tiny-deep-learning.md`](docs/literature-reviews/mcunet-tiny-deep-learning.md)
 
 ### 2. `presentations/2025-07-07-intermittent-inference-sonic-tails.pdf` (Slide Deck)
@@ -46,7 +46,7 @@ Below is the complete index of presentation files alongside detailed summaries o
 
 | Presentation File | Material Type | Primary Research Focus | Corresponding Note |
 | :--- | :--- | :--- | :--- |
-| `2026-01-01-mcunet-tiny-deep-learning.pptx`[cite: 9] | Slide Deck | System–Algorithm Co-Design (TinyNAS, TinyEngine)[cite: 9] | [`mcunet-tiny-deep-learning.md`](docs/literature-reviews/mcunet-tiny-deep-learning.md) |
+| `2026-01-01-mcunet-tiny-deep-learning.pptx` | Slide Deck | System–Algorithm Co-Design (TinyNAS, TinyEngine) | [`mcunet-tiny-deep-learning.md`](docs/literature-reviews/mcunet-tiny-deep-learning.md) |
 | `2025-07-07-intermittent-inference-sonic-tails.pdf` | Slide Deck | Intermittent Inference & Double-Buffering | [`intermittent-inference-sonic-tails.md`](docs/literature-reviews/intermittent-inference-sonic-tails.md) |
 | `2025-07-24-hybrid-power-recovery-rollswitch.pdf` | Slide Deck | Dual-Mode Crash Recovery (NVFF vs. TCCP) | [`hybrid-power-recovery-rollswitch.md`](docs/literature-reviews/hybrid-power-recovery-rollswitch.md) |
 | `2025-09-01-energy-aware-scheduling-quetzal.pdf` | Academic Poster | Predictive Scheduling & Queue Overflow Modeling | [`energy-aware-scheduling-quetzal.md`](docs/literature-reviews/energy-aware-scheduling-quetzal.md) |
