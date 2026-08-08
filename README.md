@@ -13,7 +13,7 @@ This repository holds presentation decks, academic poster materials, and literat
 
 ## Document Summaries
 
-### 1. `presentations/2026-01-01-mcunet-tiny-deep-learning.pptx` *(Slide Deck)*
+### 1. `presentations/2026-01-01-mcunet-tiny-deep-learning.pdf` *(Slide Deck)*
 * **Focus:** System–Algorithm Co-Design for MCUs
 * **Summary:** Analyzes MCUNet (Lin et al., NeurIPS 2020), which enables ImageNet-scale deep learning on resource-constrained microcontrollers. Addresses MCU limitations (SRAM <100 KB, Flash <1 MB) by optimizing activation memory rather than FLOP count alone. Key elements include **TinyNAS** (a two-stage memory-aware search optimizing width multipliers and resolutions before searching) and **TinyEngine** (an inference runtime that eliminates dynamic interpreter overhead, generating direct C code with operator fusion, loop unrolling, and loop tiling).
 
